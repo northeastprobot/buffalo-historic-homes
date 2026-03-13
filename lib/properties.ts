@@ -525,6 +525,130 @@ After years of private ownership and institutional use, Graycliff was transferre
     ],
     workHistory: [],
   },
+  {
+    slug: "medina-railroad-museum",
+    address: "530 West Ave, Medina, NY 14103",
+    neighborhood: "Medina",
+    yearBuilt: 1905,
+    architecturalStyle: "Beaux-Arts Railroad Depot",
+    architect: "New York Central Railroad (attributed)",
+    developer: "New York Central Railroad",
+    historicDesignation: "National Register of Historic Places",
+    description: `The Medina Railroad Museum occupies one of the finest surviving small-city railroad depots in New York State — the former New York Central passenger station at 530 West Avenue in Medina, a handsome Beaux-Arts structure built in 1905 at the height of American rail travel. Medina, located on the Erie Canal in Orleans County, was a prosperous agricultural and quarrying center whose economic life was organized around both the canal and the railroad corridor that paralleled it.
+
+The New York Central Railroad was one of the most powerful transportation companies in American history, and its station buildings across upstate New York reflected the railroad's pride and its desire to present a dignified image to the communities it served. The Medina station, while modest compared to the great urban terminals, is a polished example of the Beaux-Arts depot type: a symmetrical buff brick structure with limestone trim, round-arched windows, a prominent hip roof with broad eaves, and a porte-cochère that once sheltered arriving passengers.
+
+The interior retains much of its original character: high ceilings, tile floors, original woodwork in the waiting room, and the agent's bay window overlooking the tracks. For decades after rail passenger service declined, the building sat unused and deteriorating before local preservationists rallied to save it.
+
+Today the building operates as the Medina Railroad Museum, housing an extensive collection of model trains, railroading memorabilia, and historical exhibits covering the New York Central, the Erie Canal, and the history of transportation in Orleans County. A restored New York Central passenger car on the adjacent tracks offers visitors an immersive glimpse of railroad travel in its golden age.`,
+    architecturalDetails: [
+      "Beaux-Arts buff brick depot with limestone trim and round-arched windows",
+      "Symmetrical facade with prominent hip roof and broad overhanging eaves",
+      "Original porte-cochère sheltering the main entry",
+      "Agent's bay window projecting toward the former trackside",
+      "High-ceilinged waiting room with original tile floors and woodwork",
+      "Restored New York Central passenger car on adjacent tracks",
+      "Strategic Erie Canal corridor location reflecting Medina's transportation heritage",
+    ],
+    featuredImage: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Medina_Railroad_Museum.JPG/1280px-Medina_Railroad_Museum.JPG",
+    images: [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Medina_Railroad_Museum.JPG/1280px-Medina_Railroad_Museum.JPG",
+    ],
+    workHistory: [],
+  },
+  {
+    slug: "fredonia-opera-house",
+    address: "9-11 Church St, Fredonia, NY 14063",
+    neighborhood: "Fredonia",
+    yearBuilt: 1891,
+    architecturalStyle: "Richardsonian Romanesque",
+    architect: "Unknown",
+    developer: "Village of Fredonia",
+    historicDesignation: "National Register of Historic Places",
+    description: `The Fredonia Opera House, housed within the Village Hall at 9-11 Church Street, stands as the cultural heart of Chautauqua County's oldest village and one of the best-preserved Victorian-era performing arts venues in western New York. Built in 1891, the structure combines civic government functions on the lower floors with a full-scale opera house and theater on the upper level — a common arrangement in prosperous nineteenth-century American towns where civic pride and cultural aspiration went hand in hand.
+
+The building's architectural character reflects the Richardsonian Romanesque influence that swept American civic architecture in the 1880s and 1890s following the enormous success of Henry Hobson Richardson's work in Boston and elsewhere. The facade presents a bold composition of rough-cut limestone, round-arched openings, and massive corner tower elements that convey civic authority and permanence. The tower, rising above the Church Street corner, has long been a landmark of downtown Fredonia.
+
+Fredonia holds a notable place in American entertainment history as the site of the world's first performance by the Marx Brothers, who played the Fredonia Opera House in 1905. The town's name later inspired the fictional country of "Freedonia" in the 1933 Marx Brothers film "Duck Soup." The opera house has hosted a continuous tradition of live performance since its opening, including visiting theatrical companies, vaudeville acts, lectures, and concerts.
+
+Today the Fredonia Opera House operates as a year-round performing arts center, presenting live theater, independent cinema, and community events. The historic auditorium, with its original balcony and Victorian decorative details, has been carefully maintained and continues to bring audiences together in one of Chautauqua County's finest historic spaces.`,
+    architecturalDetails: [
+      "Richardsonian Romanesque rough-cut limestone with round-arched openings",
+      "Prominent corner tower marking the Church Street civic presence",
+      "Combined village hall and opera house — civic and cultural functions integrated",
+      "Victorian auditorium with original balcony and period decorative details",
+      "Massive masonry construction conveying civic permanence and authority",
+      "Arched entry vestibule with decorative stonework",
+      "Historic performance tradition since 1891, including early Marx Brothers appearances",
+    ],
+    featuredImage: "https://upload.wikimedia.org/wikipedia/commons/5/5d/Fredonia_Village_Hall.jpg",
+    images: [
+      "https://upload.wikimedia.org/wikipedia/commons/5/5d/Fredonia_Village_Hall.jpg",
+    ],
+    workHistory: [],
+  },
+  {
+    slug: "chautauqua-institution",
+    address: "1 Ames Ave, Chautauqua, NY 14722",
+    neighborhood: "Chautauqua",
+    yearBuilt: 1874,
+    architecturalStyle: "Victorian Vernacular / Camp Meeting",
+    architect: "Various (campus evolved over decades)",
+    developer: "Lewis Miller and John Heyl Vincent",
+    historicDesignation: "National Historic Landmark",
+    description: `The Chautauqua Institution, founded in 1874 on the shores of Chautauqua Lake in southwestern New York, is one of the most extraordinary cultural communities in the United States — a 750-acre Victorian village that has operated continuously as a center for education, religion, music, and the arts for over 150 years. Founded by Methodist minister John Heyl Vincent and industrialist Lewis Miller as a summer training program for Sunday school teachers, Chautauqua rapidly evolved into something far grander: a national institution that shaped American intellectual and cultural life at the turn of the twentieth century.
+
+The Chautauqua Literary and Scientific Circle, established in 1878, became the first book club in the United States, with hundreds of thousands of members across the country following the same four-year reading program. The "Chautauqua movement" inspired thousands of traveling tent shows — "circuit Chautauquas" — that brought lectures, concerts, and cultural programming to small towns across America through the 1920s.
+
+The physical campus is a National Historic Landmark of extraordinary completeness: a Victorian planned community with hundreds of cottages, hotels, auditoriums, and civic buildings constructed between the 1870s and the 1930s and remarkably well preserved. Victorian stick-style and carpenter Gothic cottages line the shaded streets of the grounds, while major public buildings include the 4,500-seat open-air Amphitheater, the Hall of Philosophy — a Greek Revival open colonnade used for lectures and discussions — and the Chautauqua Amphitheater.
+
+The Institution continues its original mission, operating a nine-week summer season each year with an extraordinary program of symphony concerts, opera, theater, lectures, religious services, and adult education that draws over 100,000 visitors annually.`,
+    architecturalDetails: [
+      "750-acre Victorian planned community with over 700 contributing historic structures",
+      "Victorian stick-style and carpenter Gothic cottages lining shaded grounds streets",
+      "4,500-seat open-air Amphitheater for symphony and major performances",
+      "Hall of Philosophy: Greek Revival open colonnade for lectures and discussions",
+      "Brick Victorian institutional buildings: hotels, hall of education, denominational houses",
+      "Original Victorian cottage district with rare intact nineteenth-century resort character",
+      "Continuous operation since 1874 — longest-running cultural institution of its type",
+    ],
+    featuredImage: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/ChautauquaInst_HallPhilosophy.jpg/1280px-ChautauquaInst_HallPhilosophy.jpg",
+    images: [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/ChautauquaInst_HallPhilosophy.jpg/1280px-ChautauquaInst_HallPhilosophy.jpg",
+    ],
+    workHistory: [],
+  },
+  {
+    slug: "morgan-manning-house",
+    address: "151 Main St, Brockport, NY 14420",
+    neighborhood: "Brockport",
+    yearBuilt: 1854,
+    architecturalStyle: "Italianate",
+    architect: "Unknown",
+    developer: "Dayton S. Morgan",
+    historicDesignation: "National Register of Historic Places",
+    description: `The Morgan-Manning House at 151 Main Street in Brockport is one of the finest surviving Italianate residences in Monroe County and an eloquent survivor of the prosperity that the Erie Canal brought to western New York's canal towns in the mid-nineteenth century. Built in 1854 for Dayton S. Morgan, a prosperous merchant and civic leader, the house reflects the aspirations of Brockport's leading citizens at the height of the canal era, when the village was a bustling commercial center on the nation's most important inland waterway.
+
+The house is a richly detailed example of the Italianate style that dominated American domestic architecture in the 1850s, inspired by the rural villas of northern Italy as interpreted through the influential pattern books of Andrew Jackson Downing and Calvert Vaux. The characteristic features of the style appear here in abundance: a low-pitched roof with wide bracketed eaves, round-arched windows with decorative hood moldings and carved stone keystones, a projecting entry porch with slender wooden columns, and a three-story cupola that was both decorative and functional as a lookout.
+
+The Morgan family sold the property to James Manning in the 1870s, and it remained in the Manning family for several generations. By the mid-twentieth century the house had passed out of private residential use and faced an uncertain future. Local preservationists formed the Western Monroe Historical Society, which acquired the property and undertook a careful restoration beginning in the 1970s.
+
+Today the Morgan-Manning House serves as a museum operated by the Western Monroe Historical Society, with period rooms furnished to reflect the mid-Victorian domestic life of a prosperous canal-era family. The property includes an original carriage house and formal gardens, creating one of the most complete Victorian house museum ensembles in the Genesee Valley.`,
+    architecturalDetails: [
+      "Italianate low-pitched roof with wide bracketed eaves",
+      "Round-arched windows with decorative hood moldings and carved keystones",
+      "Three-story cupola serving as decorative feature and observation post",
+      "Projecting entry porch with slender wooden columns and ornamental brackets",
+      "Bay windows with Italianate arched lights",
+      "Clapboard siding with decorative corner boards and window surrounds",
+      "Original carriage house and period garden completing the ensemble",
+    ],
+    featuredImage: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Morgan-Manning_House_Oct_09.jpg/1280px-Morgan-Manning_House_Oct_09.jpg",
+    images: [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Morgan-Manning_House_Oct_09.jpg/1280px-Morgan-Manning_House_Oct_09.jpg",
+    ],
+    workHistory: [],
+  },
 ]
 
 export function getPropertyBySlug(slug: string): Property | undefined {
