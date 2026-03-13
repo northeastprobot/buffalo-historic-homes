@@ -277,6 +277,130 @@ Parkside developed as one of Buffalo's first planned suburban neighborhoods, wit
     ],
     workHistory: [],
   },
+  {
+    slug: "roycroft-campus",
+    address: "31 S. Grove St, East Aurora, NY 14052",
+    neighborhood: "East Aurora",
+    yearBuilt: 1895,
+    architecturalStyle: "Arts & Crafts",
+    architect: "Elbert Hubbard (campus founder), various craftsmen",
+    developer: "Elbert Hubbard / Roycroft Press",
+    historicDesignation: "National Historic Landmark, National Register of Historic Places",
+    description: `The Roycroft Campus in East Aurora stands as the most significant surviving complex of the American Arts and Crafts movement — a fourteen-building campus where craftsmen produced hand-printed books, copper metalwork, furniture, and leather goods from 1895 until the 1930s. Founded by Elbert Hubbard, a charismatic writer and philosopher who left the Larkin Soap Company to pursue his artistic vision, the campus grew from a single print shop into a thriving artisan community that employed over five hundred workers at its peak.
+
+Hubbard was inspired by a 1894 visit to William Morris's Kelmscott Press in England, and he returned to East Aurora determined to establish an American equivalent. The Roycroft Press began publishing limited-edition books in 1895, decorated with hand-lettered titles, hand-illuminated borders, and bindings in hand-tooled leather. The quality and artistry of these productions attracted a following nationwide, and Hubbard expanded into furniture, copper metalwork, wrought iron, and leather.
+
+The campus buildings, constructed over three decades, represent a coherent expression of Arts and Crafts ideals in architecture — honest stone and timber construction, hand-crafted ornament, and buildings that seem to grow naturally from their landscape. The Roycroft Inn, constructed in 1905, housed the steady stream of visitors who came to experience the community firsthand. The campus became one of the most-visited destinations in New York State in the early twentieth century.
+
+Elbert Hubbard and his wife Alice perished on the RMS Lusitania in 1915, and the campus continued under his son Elbert Hubbard II until economic pressures forced closure in 1938. Since the 1970s, a major revival has brought artisans back to the campus. Today the Roycroft Inn operates as a boutique hotel and restaurant, and numerous original buildings house working craftspeople continuing the Roycroft tradition.`,
+    architecturalDetails: [
+      "Fourteen-building Arts and Crafts campus on fourteen acres",
+      "Roycroft Inn (1905): fieldstone construction with Arts and Crafts furnishings",
+      "Roycroft Chapel/Power House: coursed stone with hand-carved decorative details",
+      "Copper Shop: brick industrial building with Arts and Crafts fenestration",
+      "Hand-carved stonework and lettering throughout campus",
+      "Original Roycroft furniture and metalwork in surviving interiors",
+      "Coherent campus layout reflecting communal Arts and Crafts village ideals",
+    ],
+    featuredImage: "https://upload.wikimedia.org/wikipedia/commons/1/15/RoycroftCampusWelcome.jpg",
+    images: [
+      "https://upload.wikimedia.org/wikipedia/commons/1/15/RoycroftCampusWelcome.jpg",
+    ],
+    workHistory: [],
+  },
+  {
+    slug: "wilcox-mansion-roosevelt-inaugural",
+    address: "641 Delaware Ave, Buffalo, NY 14202",
+    neighborhood: "Delaware Avenue",
+    yearBuilt: 1838,
+    architecturalStyle: "Greek Revival",
+    architect: "Unknown",
+    developer: "Adam Meldrum (later Ansley Wilcox)",
+    historicDesignation: "National Historic Landmark, National Register of Historic Places",
+    description: `The Wilcox Mansion at 641 Delaware Avenue occupies a unique place in American history as the site where Theodore Roosevelt was inaugurated as the twenty-sixth President of the United States on September 14, 1901, following the assassination of President William McKinley at the Pan-American Exposition in Buffalo. Roosevelt took the oath of office in the library of this elegant Greek Revival home owned by his friend Ansley Wilcox — the only presidential inauguration to take place in a private residence.
+
+The house was originally built around 1838 and has been significantly remodeled over the decades. By the time of the 1901 inauguration, it had been updated in a refined Federal and Colonial Revival manner by Ansley Wilcox, a prominent Buffalo attorney. The library where Roosevelt was sworn in, with Wilcox's wife Louisa and key administration figures present, has been carefully preserved and restored to its 1901 appearance.
+
+Ansley Wilcox acquired the property in 1883 and made it one of Delaware Avenue's most distinguished addresses. The house sits on spacious grounds set back from the avenue, reflecting the generous setbacks that characterized Delaware Avenue's residential character in its prime years.
+
+After the Wilcox family sold the property, it went through various uses and fell into disrepair. A preservation campaign in the 1960s saved the building from demolition, and it was established as the Theodore Roosevelt Inaugural National Historic Site in 1971. Today it operates as a museum dedicated to the events of September 1901 and to the life and presidency of Theodore Roosevelt. The site's collections include period furnishings, photographs, and documents related to McKinley's assassination and Roosevelt's swearing-in.`,
+    architecturalDetails: [
+      "Greek Revival portico with Doric columns at main entry",
+      "Symmetrical five-bay facade with central pedimented pavilion",
+      "Library restored to 1901 appearance for presidential inauguration context",
+      "Spacious Delaware Avenue setback with formal grounds",
+      "Refined Federal and Colonial Revival interior details",
+      "Original wide-plank hardwood floors in historic rooms",
+      "Paneled interior shutters and six-over-six double-hung windows",
+    ],
+    featuredImage: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Theodore_Roosevelt_Inaugural_National_Historic_Site.jpg/1280px-Theodore_Roosevelt_Inaugural_National_Historic_Site.jpg",
+    images: [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Theodore_Roosevelt_Inaugural_National_Historic_Site.jpg/1280px-Theodore_Roosevelt_Inaugural_National_Historic_Site.jpg",
+    ],
+    workHistory: [],
+  },
+  {
+    slug: "hotel-lafayette",
+    address: "391 Washington St, Buffalo, NY 14203",
+    neighborhood: "Downtown Buffalo",
+    yearBuilt: 1904,
+    architecturalStyle: "Beaux-Arts",
+    architect: "Louise Blanchard Bethune",
+    developer: "Hotel Lafayette Corporation",
+    historicDesignation: "National Register of Historic Places",
+    description: `The Hotel Lafayette at 391 Washington Street is one of Buffalo's most beloved landmarks and holds the distinction of being designed by Louise Blanchard Bethune — the first professionally practicing woman architect in the United States and Buffalo's own architectural pioneer. Completed in 1904, the hotel was conceived as a first-class establishment to serve the city's growing commercial district and to accommodate visitors attending the many conventions and events that Buffalo hosted in the early twentieth century.
+
+Bethune's design is a confident exercise in the Beaux-Arts classical style, with a richly ornamented terra cotta facade organized around a rusticated base, an ornate midsection with arched windows and applied columns, and a pronounced cornice at the roofline. The Washington Street elevation presents a commanding presence in the cityscape, anchoring its corner site with a curved bay and layered classical ornament.
+
+The hotel's interior was no less impressive. The lobby featured marble floors, coffered ceilings, and ornamental plasterwork of the highest quality. The grand ballroom and dining rooms, decorated in Louis XVI style, were among the finest in upstate New York and hosted society events, banquets, and political gatherings for decades.
+
+Like many grand urban hotels, the Lafayette fell on difficult times in the latter half of the twentieth century, operating at reduced capacity and eventually closing. A heroic restoration, completed in 2012 by developer Larry Huntington, transformed the building into a boutique hotel with 76 rooms and suites. The restoration preserved and restored the magnificent public spaces — including the lobby, corridors, and ballroom — while updating guest rooms for modern use. The reopened Hotel Lafayette has become a centerpiece of Buffalo's downtown revival and a symbol of the city's resurgent confidence in its architectural heritage.`,
+    architecturalDetails: [
+      "Beaux-Arts terra cotta facade with layered classical ornament",
+      "Rusticated limestone base with arched entry portals",
+      "Curved corner bay with paired Ionic pilasters",
+      "Ornate bracketed cornice with carved cartouches",
+      "Marble lobby with coffered plaster ceiling (restored)",
+      "Louis XVI-style grand ballroom with original ornamental plasterwork",
+      "Nine-story brick and terra cotta construction on steel frame",
+    ],
+    featuredImage: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/HotelLafayette_cropped.jpg/1280px-HotelLafayette_cropped.jpg",
+    images: [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/HotelLafayette_cropped.jpg/1280px-HotelLafayette_cropped.jpg",
+    ],
+    workHistory: [],
+  },
+  {
+    slug: "ellicott-square-building",
+    address: "295 Main St, Buffalo, NY 14203",
+    neighborhood: "Downtown Buffalo",
+    yearBuilt: 1896,
+    architecturalStyle: "Chicago School Commercial",
+    architect: "D.H. Burnham & Company",
+    developer: "Charles W. Goodyear",
+    historicDesignation: "National Register of Historic Places",
+    description: `The Ellicott Square Building at 295 Main Street was, at the time of its completion in 1896, the largest office building in the world — a distinction that speaks to Buffalo's enormous commercial ambitions in the Gilded Age. Designed by the celebrated Chicago firm of D.H. Burnham & Company, the building represented a direct importation of Chicago's revolutionary commercial architecture to Buffalo and demonstrated that the Queen City could compete with the nation's most dynamic metropolitan centers.
+
+Daniel Burnham's design draws on the Chicago School tradition that he had helped to pioneer, featuring a steel skeleton expressed through the building's rational grid of windows and piers. Ten stories rise above a richly ornamented base of pink granite and terra cotta, with the building organized around a spectacular skylit interior courtyard — the largest interior atrium in the United States when constructed.
+
+The courtyard is the building's crown jewel: a vast light-filled space measuring 60 by 165 feet, topped by an ornamental iron and glass roof that floods the interior with natural light. Shops and businesses line the ground floor of the courtyard, accessed by arcaded galleries on upper floors. The elaborate ornamental ironwork of the balconies and the original mosaic tile floor of the courtyard are among the finest surviving examples of Gilded Age commercial interior design.
+
+Charles W. Goodyear, the developer, named the building to honor Joseph Ellicott, the surveyor who laid out Buffalo's street grid in 1804. The building was added to the National Register of Historic Places in 1976 and remains one of Buffalo's most visited landmarks, still operating as a commercial office building with active retail on the courtyard level.`,
+    architecturalDetails: [
+      "Ten-story steel-frame construction — world's largest office building at completion",
+      "Chicago School rational grid of windows with ornate terra cotta piers",
+      "60 x 165-foot skylit interior courtyard with ornamental iron and glass roof",
+      "Arcaded upper-floor galleries overlooking the central atrium",
+      "Original mosaic tile courtyard floor in geometric patterns",
+      "Pink granite and carved terra cotta at base with elaborate ornamental cornice",
+      "Formal Main Street facade with arched entrance and carved cartouches",
+    ],
+    featuredImage: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Ellicott_Square_Building%2C_Main_Street_and_Division_Street%2C_Buffalo%2C_NY.jpg/1280px-Ellicott_Square_Building%2C_Main_Street_and_Division_Street%2C_Buffalo%2C_NY.jpg",
+    images: [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Ellicott_Square_Building%2C_Main_Street_and_Division_Street%2C_Buffalo%2C_NY.jpg/1280px-Ellicott_Square_Building%2C_Main_Street_and_Division_Street%2C_Buffalo%2C_NY.jpg",
+    ],
+    workHistory: [],
+  },
 ]
 
 export function getPropertyBySlug(slug: string): Property | undefined {
