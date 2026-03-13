@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --cream: #faf8f4;
+  --charcoal: #1a1a1a;
+  --gold: #b8860b;
+  --gold-light: #d4a017;
+  --warm-gray: #6b6560;
+  --border: #e8e3da;
+}
+
+html {
+  background-color: #faf8f4;
+}
+
+body {
+  background-color: #faf8f4;
+  color: #1a1a1a;
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+.serif {
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+.prose-editorial {
+  font-size: 1.0625rem;
+  line-height: 1.75;
+  color: #2a2a2a;
+}
+
+.prose-editorial p {
+  margin-bottom: 1.25rem;
+}
+
+.gold-underline {
+  text-decoration: underline;
+  text-decoration-color: #b8860b;
+  text-underline-offset: 4px;
+}
+
+.nav-link {
+  font-size: 0.8125rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #1a1a1a;
+  transition: color 0.2s;
+}
+
+.nav-link:hover {
+  color: #b8860b;
+}
+
+.card-hover {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 32px rgba(0,0,0,0.12);
+}
