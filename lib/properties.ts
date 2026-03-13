@@ -401,6 +401,130 @@ Charles W. Goodyear, the developer, named the building to honor Joseph Ellicott,
     ],
     workHistory: [],
   },
+  {
+    slug: "buffalo-city-hall",
+    address: "65 Niagara Square, Buffalo, NY 14202",
+    neighborhood: "Downtown Buffalo",
+    yearBuilt: 1931,
+    architecturalStyle: "Art Deco",
+    architect: "Dietel, Wade & Jones",
+    developer: "City of Buffalo",
+    historicDesignation: "National Register of Historic Places",
+    description: `Buffalo City Hall at 65 Niagara Square is one of the finest Art Deco civic buildings in the United States and, at 32 stories and 378 feet, the tallest city hall in the nation. Completed in 1931 during the depths of the Great Depression, it stands as a monument to Buffalo's civic ambition and to the extraordinary talent of its designers — the local firm of Dietel, Wade & Jones — who created an authentically original work of Art Deco architecture rather than merely applying period ornament to a conventional tower.
+
+The building's design is a tour de force of Art Deco integration: every element, from the soaring massing to the smallest decorative detail, is governed by the same geometric and symbolic logic. The tower rises from a broad base in a series of setbacks that echo the stepped profiles of pre-Columbian temples — a common Art Deco motif — before culminating in an observation deck and pyramidal crown at the top. Polychrome terra cotta in buff, gold, and reddish-brown covers the upper portions, with intricate bas-relief panels depicting the history and industry of Buffalo and western New York.
+
+The Council Chambers on the thirteenth floor are among the most spectacular Art Deco public interiors in America. The vast circular room features a vaulted ceiling of ornamental plasterwork, walls of polished marble, and bronze light fixtures of extraordinary craftsmanship. Murals by noted artist William de Leftwich Dodge depict allegorical scenes from the region's history.
+
+City Hall remains in active use as Buffalo's municipal government center. The observation deck on the 25th floor offers one of the best panoramic views of the city and Lake Erie and is open to visitors, making the building both a working civic institution and one of Buffalo's most beloved tourist destinations.`,
+    architecturalDetails: [
+      "32-story Art Deco tower — tallest city hall in the United States at 378 feet",
+      "Stepped setback massing with polychrome buff, gold, and reddish-brown terra cotta",
+      "Bas-relief terra cotta panels depicting Buffalo's history and industry",
+      "Spectacular circular Council Chamber with vaulted plaster ceiling",
+      "Polished marble walls and bronze light fixtures in principal interiors",
+      "Observation deck on 25th floor with panoramic views of city and Lake Erie",
+      "Intricate geometric Art Deco ornament at cornice, spandrels, and entry",
+    ],
+    featuredImage: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/View_of_Buffalo_City_Hall_%28cropped%29.jpg/1280px-View_of_Buffalo_City_Hall_%28cropped%29.jpg",
+    images: [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/View_of_Buffalo_City_Hall_%28cropped%29.jpg/1280px-View_of_Buffalo_City_Hall_%28cropped%29.jpg",
+    ],
+    workHistory: [],
+  },
+  {
+    slug: "st-pauls-episcopal-cathedral",
+    address: "128 Pearl St, Buffalo, NY 14202",
+    neighborhood: "Downtown Buffalo",
+    yearBuilt: 1851,
+    architecturalStyle: "Gothic Revival",
+    architect: "Richard Upjohn",
+    developer: "St. Paul's Episcopal Church",
+    historicDesignation: "National Register of Historic Places",
+    description: `St. Paul's Episcopal Cathedral at 128 Pearl Street is Richard Upjohn's masterwork in western New York and one of the finest Gothic Revival churches in the United States. Designed by the same architect who created Trinity Church in New York City — the defining American Gothic Revival building — St. Paul's was completed in 1851 and immediately recognized as an architectural landmark of the first order.
+
+Richard Upjohn was the foremost proponent of the Gothic Revival ecclesiastical style in America, and his designs were guided by the belief that Gothic architecture — with its pointed arches, stone construction, and soaring verticality — was the natural and proper expression of Christian worship. St. Paul's embodies these convictions in its cruciform plan, its rough-cut Medina sandstone walls, its steeply pitched slate roofs, and its tower that, at 270 feet, remains one of the tallest structures in downtown Buffalo.
+
+The interior is breathtaking. The nave, with its high pointed arches and timber trusses, creates a space of austere grandeur. Light enters through superb stained glass windows, including a magnificent rose window at the west end. The stone work throughout — in the carved capitals, the clustered piers, and the intricate tracery of the windows — reflects the skill of nineteenth-century craftsmen working at the height of the Gothic Revival.
+
+The cathedral has been the spiritual center of Buffalo's Episcopal community for over 170 years and has witnessed many of the city's most significant historic moments. It has been thoughtfully maintained and has undergone several careful restorations that have preserved its original character. The building's dramatic silhouette, rising above the surrounding commercial district, remains one of the most powerful images in downtown Buffalo's architectural landscape.`,
+    architecturalDetails: [
+      "Cruciform Gothic Revival plan with 270-foot tower in rough-cut Medina sandstone",
+      "Steeply pitched slate roofs with carved stone pinnacles",
+      "High pointed nave arches supported on clustered stone piers",
+      "Timber hammer-beam and scissor-truss roof construction",
+      "Magnificent rose window and historic stained glass throughout",
+      "Carved stone capitals and Gothic tracery in window openings",
+      "Prominent downtown presence anchoring the Pearl Street streetscape",
+    ],
+    featuredImage: "https://upload.wikimedia.org/wikipedia/commons/f/f3/St._Paul%27s_Episcopal_Cathedral%2C_Buffalo%2C_New_York%2C_October_2012.jpg",
+    images: [
+      "https://upload.wikimedia.org/wikipedia/commons/f/f3/St._Paul%27s_Episcopal_Cathedral%2C_Buffalo%2C_New_York%2C_October_2012.jpg",
+    ],
+    workHistory: [],
+  },
+  {
+    slug: "old-fort-niagara",
+    address: "Fort Niagara State Park, Youngstown, NY 14174",
+    neighborhood: "Niagara / Youngstown",
+    yearBuilt: 1726,
+    architecturalStyle: "French Colonial / Military Fortification",
+    architect: "Gaspard-Joseph Chaussegros de Léry",
+    developer: "Kingdom of France",
+    historicDesignation: "National Historic Landmark, National Register of Historic Places",
+    description: `Old Fort Niagara at the mouth of the Niagara River is one of the oldest and most historically significant fortifications in North America, with roots stretching back to 1679 when French explorer René-Robert Cavelier, Sieur de La Salle, erected a temporary stockade at the strategic junction of the Niagara River and Lake Ontario. The present stone fortifications, begun in 1726 under the direction of French military engineer Gaspard-Joseph Chaussegros de Léry, represent the most substantial surviving example of French colonial military architecture in the eastern United States.
+
+The centerpiece of the complex is the "French Castle" — the Maison à Mâchicoulis or House of Peace — a substantial stone structure built in 1726 under the guise of a trading post to avoid alarming the neighboring Iroquois. The three-story building, with its projecting corner towers, loopholed walls, and machicolation, was designed to serve as both a residence and a fortification, and it remains the oldest surviving building in the Great Lakes region.
+
+The fort passed from French to British hands following the French and Indian War in 1759 and was held by the British throughout the American Revolution, serving as a base for Loyalist raids into the Mohawk Valley. Under the Jay Treaty of 1796, it was transferred to the United States but was recaptured by British forces during the War of 1812. The Americans regained control in 1815 and the fort remained an active military installation through both World Wars.
+
+Today Old Fort Niagara is operated as a New York State Historic Site and is one of the most visited historic attractions in western New York. Living history programs, military re-enactments, and excellent interpretive displays bring three centuries of Great Lakes history to life on this extraordinary site.`,
+    architecturalDetails: [
+      "French Castle (1726): three-story stone fortification with corner machiolation towers",
+      "Coursed limestone construction with loopholed walls for musket defense",
+      "Corner towers with conical roofs providing flanking fire",
+      "British-era earthwork redoubts and defensive ditches (post-1759)",
+      "American-era stone and masonry powder magazines and barracks",
+      "Strategic location commanding the junction of Lake Ontario and the Niagara River",
+      "Oldest surviving building in the Great Lakes region (French Castle, 1726)",
+    ],
+    featuredImage: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/French_castle_at_Fort_Niagara_2.JPG/1280px-French_castle_at_Fort_Niagara_2.JPG",
+    images: [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/French_castle_at_Fort_Niagara_2.JPG/1280px-French_castle_at_Fort_Niagara_2.JPG",
+    ],
+    workHistory: [],
+  },
+  {
+    slug: "graycliff-estate",
+    address: "6472 Old Lake Shore Rd, Derby, NY 14047",
+    neighborhood: "Derby / Lake Erie",
+    yearBuilt: 1926,
+    architecturalStyle: "Prairie Style",
+    architect: "Frank Lloyd Wright",
+    developer: "Darwin D. Martin",
+    historicDesignation: "National Register of Historic Places",
+    description: `Graycliff, perched dramatically on the limestone bluffs above Lake Erie in Derby, New York, is the summer estate Frank Lloyd Wright designed for Darwin D. Martin and his wife Isabelle between 1926 and 1931. The same client for whom Wright had designed the magnificent Martin House complex in Buffalo two decades earlier, Darwin Martin commissioned Graycliff as a summer retreat, and Wright responded with a design that is among his most joyful and site-responsive works.
+
+The name "Graycliff" derives from the gray limestone bluffs that form the dramatic western edge of the property, where the land drops sharply to Lake Erie some forty feet below. Wright seized on this topography as the organizing principle of the design: the main house and guest house are sited near the cliff's edge, with broad terraces cantilevering toward the lake and horizontal bands of windows that frame the sweeping views of Lake Erie and the Canadian shore beyond.
+
+The main residence, called the Martin House, is a two-story Prairie Style composition with the characteristic Wright vocabulary of low-pitched roofs, wide overhanging eaves, and strong horizontal emphasis. Bands of casement windows and continuous horizontal bands of Roman brick give the house a streamlined quality that anticipates Wright's later Usonian designs. The guest cottage, called the Garage and Servants' Quarters, completes the ensemble and features some of Wright's most inventive ornamental brickwork.
+
+After years of private ownership and institutional use, Graycliff was transferred to the non-profit Graycliff Conservancy in 1997. An extensive restoration program has been underway since, carefully documenting and restoring the buildings to their 1931 appearance based on Wright's original drawings and historic photographs. The estate is open for tours and has become an essential destination for anyone interested in Frank Lloyd Wright's work.`,
+    architecturalDetails: [
+      "Two-story Prairie Style main house sited on limestone bluffs 40 feet above Lake Erie",
+      "Broad cantilevered terraces extending toward the lake",
+      "Continuous horizontal bands of casement windows framing lake views",
+      "Roman brick with pronounced horizontal mortar joints",
+      "Low-pitched hipped roofs with wide overhanging eaves",
+      "Guest cottage/garage with inventive ornamental brickwork",
+      "Strong horizontal banding in both massing and material expressing Wright's Prairie philosophy",
+    ],
+    featuredImage: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Graycliff.jpg/1280px-Graycliff.jpg",
+    images: [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Graycliff.jpg/1280px-Graycliff.jpg",
+    ],
+    workHistory: [],
+  },
 ]
 
 export function getPropertyBySlug(slug: string): Property | undefined {
