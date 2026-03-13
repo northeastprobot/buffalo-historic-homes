@@ -47,7 +47,7 @@ After decades of neglect — including the demolition of the pergola, conservato
       "Original Roman brick in warm earth tones",
       "Wisteria pergola connecting main house to conservatory (reconstructed)",
     ],
-    featuredImage: "https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=1200&q=80",
+    featuredImage: "https://upload.wikimedia.org/wikipedia/commons/b/bf/Darwin_D._Martin_House.jpg",
     images: [
       "https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=1200&q=80",
       "https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=1200&q=80",
@@ -78,7 +78,7 @@ The building suffered years of neglect in the mid-twentieth century but was resc
       "Original ornamental ironwork and art glass in the lobby",
       "Reddish-brown terracotta glaze with organic botanical motifs",
     ],
-    featuredImage: "https://images.unsplash.com/photo-1486325212027-8081e485255e?w=1200&q=80",
+    featuredImage: "https://upload.wikimedia.org/wikipedia/commons/1/13/Guaranty_Building%2C_Buffalo.jpg",
     images: [
       "https://images.unsplash.com/photo-1486325212027-8081e485255e?w=1200&q=80",
       "https://images.unsplash.com/photo-1494526585095-c41746248156?w=1200&q=80",
@@ -110,7 +110,7 @@ After the facility closed in 1974, the buildings fell into serious disrepair. A 
       "Olmsted-designed therapeutic landscape grounds",
       "Bold corbeled cornices and carved stone foliate details",
     ],
-    featuredImage: "https://images.unsplash.com/photo-1464146072230-91cabc968266?w=1200&q=80",
+    featuredImage: "https://upload.wikimedia.org/wikipedia/commons/e/e7/North_Wing%2C_Old_Buffalo_State_Hospital%2C_Richardson_Olmsted_Complex%2C_Forest%2C_Buffalo%2C_NY_-_52596003660.jpg",
     images: [
       "https://images.unsplash.com/photo-1464146072230-91cabc968266?w=1200&q=80",
       "https://images.unsplash.com/photo-1605146769289-a3b5a0e7c9f3?w=1200&q=80",
