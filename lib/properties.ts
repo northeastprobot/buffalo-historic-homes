@@ -649,6 +649,99 @@ Today the Morgan-Manning House serves as a museum operated by the Western Monroe
     ],
     workHistory: [],
   },
+  {
+    slug: "lockport-locks-erie-canal",
+    address: "210 Market St, Lockport, NY 14094",
+    neighborhood: "Lockport",
+    yearBuilt: 1825,
+    architecturalStyle: "Industrial / Civil Engineering",
+    architect: "Benjamin Wright and Nathan Roberts (chief engineers)",
+    developer: "New York State (Erie Canal Commission)",
+    historicDesignation: "National Historic Landmark, National Register of Historic Places",
+    description: `The Lockport Locks represent one of the greatest engineering achievements of nineteenth-century America — the solution to the most dramatic engineering challenge on the entire 363-mile Erie Canal. When surveyors laid out the canal route across New York State in the 1810s, they confronted a seemingly insurmountable obstacle at Lockport: the Niagara Escarpment, a sheer limestone ridge rising 60 feet above the canal level below. Engineers Benjamin Wright and Nathan Roberts devised a solution of breathtaking boldness: a double flight of five paired locks — one for eastbound traffic, one for westbound — cut directly through the escarpment's solid limestone bedrock.
+
+Completed in 1825 as part of the original Erie Canal, the "Flight of Five" locks raised or lowered boats the full 60-foot height of the escarpment in a single dramatic sequence. The locks were hand-cut from the solid limestone ridge, a feat accomplished by hundreds of immigrant workers — many of them newly arrived Irish laborers — over several years of brutal labor with only hand tools and black powder.
+
+The limestone cut through the escarpment, still visible today, is itself an extraordinary artifact: a canyon up to 30 feet deep and nearly a mile long, its walls showing the marks of hand drilling and powder blasting from 1823. The original 1825 lock structures, though later modified and supplemented, established the industrial character that gives Lockport its name and identity.
+
+The locks attracted visitors from the moment of their completion, and the town of Lockport grew up almost overnight to serve the traffic they generated. Today the Erie Canal Museum in Lockport and the adjacent Lockport Cave and Underground Boat Ride preserve the history of the locks, while active modern locks continue to lift and lower recreational boats on the current Erie Canal.`,
+    architecturalDetails: [
+      "Double flight of five paired locks raising boats 60 feet over the Niagara Escarpment",
+      "Hand-cut limestone canyon up to 30 feet deep through solid escarpment bedrock",
+      "Original 1825 stone lock chambers with hand-set masonry walls",
+      "Industrial infrastructure: lock tender houses, waste weirs, and overflow channels",
+      "Limestone cut visible for nearly one mile through the escarpment",
+      "Active modern locks adjacent to historic 1825 structures",
+      "Canal-era commercial and industrial buildings lining the historic lock district",
+    ],
+    featuredImage: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Erie_Canal_and_Flight_of_Five_Locks_from_Canal_Street%2C_Lockport%2C_New_York_-_20210531.jpg/1280px-Erie_Canal_and_Flight_of_Five_Locks_from_Canal_Street%2C_Lockport%2C_New_York_-_20210531.jpg",
+    images: [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Erie_Canal_and_Flight_of_Five_Locks_from_Canal_Street%2C_Lockport%2C_New_York_-_20210531.jpg/1280px-Erie_Canal_and_Flight_of_Five_Locks_from_Canal_Street%2C_Lockport%2C_New_York_-_20210531.jpg",
+    ],
+    workHistory: [],
+  },
+  {
+    slug: "albright-knox-art-gallery",
+    address: "1285 Elmwood Ave, Buffalo, NY 14222",
+    neighborhood: "Elmwood Village",
+    yearBuilt: 1905,
+    architecturalStyle: "Neoclassical / Greek Revival",
+    architect: "Edward B. Green",
+    developer: "Buffalo Fine Arts Academy / John J. Albright",
+    historicDesignation: "National Register of Historic Places",
+    description: `The Albright-Knox Art Gallery — now known as the Buffalo AKG Art Museum — at 1285 Elmwood Avenue is one of the great art museums of the United States, housed in a magnificent Neoclassical building that is itself a landmark of American civic architecture. The original building was designed by Buffalo's preeminent architect Edward B. Green and funded by industrialist and philanthropist John J. Albright, and it opened in 1905 as the home of the Buffalo Fine Arts Academy, one of the oldest art institutions in the country.
+
+Green's design is among the finest American examples of the Neoclassical temple form applied to museum architecture. The building's austere Greek Doric portico — with its massive unfluted columns of Vermont marble — presents one of the most powerful classical facades in upstate New York. The severity of the exterior gives way inside to grand top-lit galleries perfectly suited to the display of painting and sculpture. A Knox addition of 1962 by Gordon Bunshaft of Skidmore, Owings & Merrill extended the museum with a glass-walled wing that has itself become a modernist landmark.
+
+The Albright-Knox built one of the most remarkable collections of modern and contemporary art of any museum its size, with particularly strong holdings in Abstract Expressionism, Pop Art, and contemporary painting and sculpture. Works by Pollock, de Kooning, Warhol, and hundreds of other major artists made the collection internationally significant.
+
+In 2019, the institution embarked on a transformative $230 million expansion designed by New York firm Shohei Shigematsu of OMA, which added a major new building adjacent to the historic structure while preserving and restoring Green's 1905 original. The expanded campus reopened in 2023 as the Buffalo AKG Art Museum, with the historic building serving as the anchor of a revitalized campus.`,
+    architecturalDetails: [
+      "Neoclassical Greek Doric portico with unfluted Vermont marble columns",
+      "Severe classical facade with tripartite marble base and entablature",
+      "Grand top-lit interior galleries for optimal natural light on artwork",
+      "Knox Addition (1962) by Gordon Bunshaft/SOM: modernist glass-walled wing",
+      "OMA expansion (2023) adding contemporary galleries while preserving historic structure",
+      "Elmwood Avenue presence anchoring the cultural corridor of the neighborhood",
+      "Vermont marble construction throughout original 1905 building",
+    ],
+    featuredImage: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/2024.10.10_AKGCampusExteriorDronePhotos-1001.jpg/1280px-2024.10.10_AKGCampusExteriorDronePhotos-1001.jpg",
+    images: [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/2024.10.10_AKGCampusExteriorDronePhotos-1001.jpg/1280px-2024.10.10_AKGCampusExteriorDronePhotos-1001.jpg",
+    ],
+    workHistory: [],
+  },
+  {
+    slug: "pierce-arrow-motor-car-company",
+    address: "1695 Elmwood Ave, Buffalo, NY 14207",
+    neighborhood: "Black Rock / Elmwood",
+    yearBuilt: 1906,
+    architecturalStyle: "Industrial Daylight Factory",
+    architect: "Albert Kahn (attributed)",
+    developer: "Pierce-Arrow Motor Car Company",
+    historicDesignation: "National Register of Historic Places",
+    description: `The Pierce-Arrow Motor Car Company factory complex at 1695 Elmwood Avenue stands as one of the most significant surviving industrial landmarks in western New York — the birthplace of one of America's most celebrated and prestigious automobiles. Founded in Buffalo in 1901, Pierce-Arrow grew from a manufacturer of bicycles and birdcages into the producer of the finest and most expensive motorcar in America, whose customers included presidents, royalty, and the ultra-wealthy elite of the Gilded Age and Jazz Era.
+
+The company's Elmwood Avenue factory complex was constructed beginning in 1906 and expanded through the 1910s and 1920s. The multi-building campus exemplifies the "daylight factory" building type pioneered by industrial architect Albert Kahn for the Ford Motor Company — a rational system of reinforced concrete construction with vast windows that flooded the factory floor with natural light, improving working conditions and enabling precise manufacturing. The Pierce-Arrow buildings represent an early and significant adoption of this progressive industrial building type in Buffalo.
+
+Pierce-Arrow automobiles were renowned for their quality, elegance, and engineering innovation. The company introduced the fender-mounted headlight — a feature that became a Pierce-Arrow trademark — and produced cars for U.S. presidents from William Howard Taft through Franklin D. Roosevelt. The factory at its peak employed thousands of workers and embodied Buffalo's status as a major center of American automobile manufacturing.
+
+The Depression devastated Pierce-Arrow's market, and the company ceased production in 1938. The factory buildings survived and today house the Buffalo Transportation Pierce-Arrow Museum, which preserves a remarkable collection of Pierce-Arrow automobiles alongside exhibits on Buffalo's transportation history. The museum is a pilgrimage site for automotive historians and enthusiasts worldwide.`,
+    architecturalDetails: [
+      "Daylight factory concrete construction with expansive multi-pane industrial windows",
+      "Reinforced concrete frame with flat slabs — early adoption of modern industrial building type",
+      "Multi-building campus spanning several acres of the Elmwood Avenue industrial corridor",
+      "Sawtooth roof sections providing northern light on factory floors",
+      "Brick cladding with minimal classical ornament at entry bays",
+      "Original administrative offices with period millwork",
+      "Museum collection of historic Pierce-Arrow automobiles displayed in factory spaces",
+    ],
+    featuredImage: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Buffalo_Transportation_Pierce_Arrow_Museum.jpg/1280px-Buffalo_Transportation_Pierce_Arrow_Museum.jpg",
+    images: [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Buffalo_Transportation_Pierce_Arrow_Museum.jpg/1280px-Buffalo_Transportation_Pierce_Arrow_Museum.jpg",
+    ],
+    workHistory: [],
+  },
 ]
 
 export function getPropertyBySlug(slug: string): Property | undefined {
@@ -707,5 +800,77 @@ export const neighborhoods = [
       "South Buffalo's residential streets preserve a remarkable concentration of early twentieth-century working-class housing, including Irish and Polish immigrant neighborhoods.",
     character:
       "American Foursquares, Craftsman cottages, and double-decker flats from the 1900s–1940s.",
+  },
+  {
+    name: "Downtown Buffalo",
+    slug: "downtown-buffalo",
+    description:
+      "Buffalo's downtown core contains one of the most remarkable collections of commercial and civic architecture in America, from Gilded Age skyscrapers to Art Deco civic monuments.",
+    character:
+      "Beaux-Arts hotels, Chicago School office towers, Art Deco civic buildings, and Gothic Revival churches from the 1850s–1930s.",
+  },
+  {
+    name: "East Aurora",
+    slug: "east-aurora",
+    description:
+      "The village of East Aurora, eighteen miles southeast of Buffalo, was home to the Roycroft Arts and Crafts community — one of the most significant artistic movements in American history.",
+    character:
+      "Arts and Crafts campus buildings, Victorian vernacular commercial architecture, and early twentieth-century residential streetscapes.",
+  },
+  {
+    name: "Niagara / Youngstown",
+    slug: "niagara-youngstown",
+    description:
+      "The Niagara frontier, anchored by Old Fort Niagara at the mouth of the Niagara River, preserves three centuries of military and civic history at one of North America's most strategic locations.",
+    character:
+      "French Colonial fortifications, nineteenth-century military architecture, and Victorian-era commercial buildings.",
+  },
+  {
+    name: "Derby / Lake Erie",
+    slug: "derby-lake-erie",
+    description:
+      "The Lake Erie shoreline south of Buffalo, including the hamlet of Derby in the Town of Evans, contains some of the region's most spectacular lakefront historic properties.",
+    character:
+      "Prairie Style estates, Victorian summer cottages, and lakefront vernacular architecture from the 1880s–1930s.",
+  },
+  {
+    name: "Chautauqua",
+    slug: "chautauqua",
+    description:
+      "The Chautauqua Institution grounds constitute a National Historic Landmark of extraordinary completeness — a Victorian planned community devoted to education, religion, and the arts.",
+    character:
+      "Victorian stick-style and carpenter Gothic cottages, civic auditoriums, and institutional buildings from the 1870s–1930s.",
+  },
+  {
+    name: "Medina",
+    slug: "medina",
+    description:
+      "Medina, an Erie Canal town in Orleans County, preserves a remarkable concentration of canal-era commercial and civic architecture built from the distinctive local Medina sandstone.",
+    character:
+      "Canal-era commercial blocks, Beaux-Arts civic and railroad buildings, and Victorian residential architecture from the 1820s–1910s.",
+  },
+  {
+    name: "Lockport",
+    slug: "lockport",
+    description:
+      "Lockport owes its existence and name to the Erie Canal locks that conquered the Niagara Escarpment — one of the great engineering achievements of nineteenth-century America.",
+    character:
+      "Erie Canal industrial infrastructure, canal-era commercial architecture, and Victorian residential neighborhoods from the 1820s–1890s.",
+  },
+  {
+    name: "Brockport",
+    slug: "brockport",
+    description:
+      "Brockport, a Monroe County village on the Erie Canal, grew rapidly in the mid-nineteenth century as a prosperous agricultural and commercial center whose wealth is preserved in its fine Italianate and Greek Revival architecture.",
+    character:
+      "Italianate and Greek Revival residences and commercial blocks from the 1840s–1870s, reflecting canal-era prosperity.",
+  },
+  {
+    name: "Fredonia",
+    slug: "fredonia",
+    description:
+      "Fredonia, in Chautauqua County, claims historic distinction as the site of the nation's first natural gas well and preserves an exceptional collection of nineteenth-century civic and residential architecture.",
+    character:
+      "Richardsonian Romanesque civic buildings, Italianate commercial blocks, and Victorian residential architecture from the 1850s–1890s.",
   },
 ]
