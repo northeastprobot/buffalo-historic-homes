@@ -3,8 +3,8 @@ import Image from "next/image";
 import { properties, neighborhoods } from "@/lib/properties";
 
 export default function HomePage() {
-  const featured = properties.slice(0, 6);
-  const recent = properties.slice(0, 3);
+  const featured = properties.filter(p => p.featuredImage.includes("wikimedia")).slice(0, 6);
+  const recent = properties.filter(p => p.featuredImage.includes("wikimedia")).slice(0, 3);
 
   return (
     <div>
